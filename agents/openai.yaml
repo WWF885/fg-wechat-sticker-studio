@@ -1,0 +1,7 @@
+interface:
+  display_name: "微信表情包套装工厂"
+  short_description: "24枚微信动态表情：主题、H3动效、透明GIF、三件套、上传全流程"
+  brand_color: "#17A34A"
+  default_prompt: "用 $fg-wechat-sticker-studio 按这个主题做一套 24 枚微信动态表情包。"
+policy:
+  allow_implicit_invocation: true
