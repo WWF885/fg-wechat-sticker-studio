@@ -1,0 +1,42 @@
+{
+  "pack_name": "<专辑名>",
+  "theme": "<主题>",
+  "character": "海峡旅者 Q版王文锋",
+  "created_at": "YYYY-MM-DD",
+  "specs": {
+    "count": 24,
+    "width": 240,
+    "height": 240,
+    "frames": 21,
+    "max_kb": 500,
+    "format": "GIF",
+    "transparent": true,
+    "cover": "240x240 PNG",
+    "icon": "50x50 PNG",
+    "banner": "750x400 JPG"
+  },
+  "files": [],
+  "assets": {
+    "cover": "配套素材/封面_240x240.png",
+    "icon": "配套素材/头像_50x50.png",
+    "banner": "配套素材/横幅_750x400.jpg",
+    "contact_sheet": "预览/24格总览.png",
+    "animated_preview": "预览/24格动图预览.gif"
+  },
+  "upload": {
+    "album_name": "<专辑名>",
+    "intro": "<80字以内介绍>",
+    "copyright": "王文锋",
+    "type": "卡通表情/其他",
+    "role": "人物角色 > 男人",
+    "style": "日常 + 搞笑",
+    "topic": "工作/职场",
+    "region": "全球",
+    "price": "免费",
+    "status": "未提交",
+    "stikerid": "",
+    "submitted_at": "",
+    "screenshot": "",
+    "review_note": ""
+  }
+}
